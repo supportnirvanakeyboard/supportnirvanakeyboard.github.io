@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nirvana Klavye – Gizlilik Politikası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, trustworthy legal page
+   IDEA: the keyboard's own pastel card — a policy set like a well-typed memo
+   PICTURE: the app's 9/ABC key as the mark beside a one-line promise
+   COLOUR and TYPE: Nirvana pastel (#E9ECF1, #F7F6F2, #252726, accent #3E63CD), Poppins
+   LAYOUT: one readable column, language switch, summary card first, then numbered sections */
+:root{color-scheme:light dark;--bg:light-dark(#E9ECF1,#16181C);--card:light-dark(#F7F6F2,#202329);--ink:light-dark(#252726,#ECEEF1);--sub:light-dark(#5B626A,#A9B0B9);--line:light-dark(#DDE0E7,#2E323A);--acc:light-dark(#3E63CD,#8FB0FF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;font-weight:300;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.mark{flex:none;width:64px;height:64px;border-radius:18px;background:#252726;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.mark b{font-weight:500;font-size:28px}.mark i{font-style:normal;font-size:10px;letter-spacing:2px;margin-top:3px;opacity:.85}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
+.meta{color:var(--sub);font-size:14px;margin-top:4px}
+.lang{display:flex;gap:6px;margin:0 0 22px}
+.lang a{font-size:14px;text-decoration:none;color:var(--ink);padding:8px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.lang a.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border-radius:20px;padding:20px 22px;border:1px solid var(--line);margin-bottom:26px}
+.card p{margin:0 0 10px;font-weight:400}.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+h2{font-size:19px;font-weight:500;margin:30px 0 8px;line-height:1.3}
+h2 span{color:var(--acc);margin-right:8px}
+p,li{max-width:68ch}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:14px;color:var(--sub)}
+tr:last-child td{border-bottom:0}
+a{color:var(--acc)}
+code{font-size:14px}
+footer{margin-top:40px;color:var(--sub);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+[data-l]{display:none}
+html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{border:0;padding:3px 12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark" aria-hidden="true"><b>9</b><i>ABC</i></div>
+  <div>
+    <h1><span data-l="tr" style="display:inline">Gizlilik Politikası</span></h1>
+    <div class="meta">Nirvana Klavye · <span class="upd"></span></div>
+  </div>
+</header>
+
+<nav class="lang" aria-label="Dil / Language">
+  <a href="#tr" id="btn-tr">Türkçe</a>
+  <a href="#en" id="btn-en">English</a>
+</nav>
+
+<!-- ======================= TÜRKÇE ======================= -->
+<section data-l="tr" lang="tr">
+  <div class="card">
+    <p>Kısaca: Yazdıklarınız telefonunuzda kalır. Nirvana Klavye yazdıklarınızı bize ya da başka birine göndermez, reklam göstermez, sizi izlemez.</p>
+    <ul>
+      <li>Hesap açmanız gerekmez; adınızı, e-postanızı ya da konumunuzu almayız.</li>
+      <li>Öğrenilen kelimeler, pano geçmişi, sık kullanılanlar ve kısayollar sadece telefonunuzda saklanır.</li>
+      <li>Şifre kutularında klavye hiçbir şey öğrenmez ve öneri göstermez.</li>
+    </ul>
+  </div>
+
+  <p>Bu politika, Android için Nirvana Klavye uygulamasının ("uygulama", "klavye") hangi bilgileri nasıl kullandığını açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
+
+  <h2><span>1</span>Yazdıklarınız</h2>
+  <p>Klavyede yazdığınız her şey, kelime tahmini ve öneriler dahil, tamamen telefonunuzun içinde işlenir. Yazdıklarınız bize gönderilmez, sunucularımızda saklanmaz. Bizim bir sunucumuz yoktur.</p>
+  <p>Klavye daha iyi tahmin yapabilmek için sık yazdığınız kelimeleri ve hangi kelimenin hangisinden sonra geldiğini öğrenir. Bu bilgiler sadece telefonunuzda saklanır. İsterseniz Ayarlar → Gizlilik bölümünden öğrenmeyi kapatabilir ya da öğrenilen kelimeleri silebilirsiniz. Şifre kutularında ve "kişiselleştirilmiş öğrenme yapma" isteyen kutularda klavye hiçbir şey öğrenmez.</p>
+
+  <h2><span>2</span>Telefonda saklanan bilgiler</h2>
+  <table class="stack">
+    <thead><tr><th>Bilgi</th><th>Neden</th><th>Nerede</th></tr></thead>
+    <tbody>
+      <tr><td>Öğrenilen kelimeler ve kelime sıraları</td><td>Daha iyi tahmin</td><td>Sadece telefonunuz</td></tr>
+      <tr><td>Pano geçmişi</td><td>Kopyaladıklarınızı tekrar yapıştırabilmeniz</td><td>Sadece telefonunuz; seçtiğiniz süre sonunda silinir. Hassas olarak işaretlenen kopyalar kaydedilmez.</td></tr>
+      <tr><td>Sık kullanılanlar, kısayollar, ayarlar</td><td>Sizin eklediğiniz içerik</td><td>Sadece telefonunuz</td></tr>
+    </tbody>
+  </table>
+  <p>Uygulamayı kaldırdığınızda bu bilgilerin hepsi telefonunuzdan silinir.</p>
+
+  <h2><span>3</span>İzinler ve neden istendikleri</h2>
+  <ul>
+    <li><b>Mikrofon:</b> Sadece sesle yazma düğmesine dokunduğunuzda kullanılır. Konuşmanız telefonunuzun ses tanıma hizmetine iletilir. Bu hizmet genellikle Google'a aittir ve sesi kendi gizlilik politikasına göre, gerekirse internet üzerinden işler. Ses kaydı bizim tarafımızdan saklanmaz.</li>
+    <li><b>Kişiler (rehber):</b> İki durumda, siz izin verirseniz okunur: "Kişileri sözlüğe aktar" dediğinizde isimler telefonunuzdaki sözlüğe eklenir; "Numarada kişi adını göster" açıksa, yazdığınız ya da kopyaladığınız bir numaranın rehberinizde kime ait olduğu telefonunuzun içinde eşleştirilir. Rehberiniz hiçbir yere gönderilmez ve kopyalanmaz.</li>
+    <li><b>İnternet:</b> Şunlar için kullanılır: çeviri dil paketlerinin ilk indirilmesi, hareketli emojilerin ilk indirilmesi, ses tanıma (gerekirse) ve Google Play üzerinden satın alma. Yazdıklarınız bu amaçlarla gönderilmez.</li>
+    <li><b>Titreşim:</b> Tuş titreşimi için.</li>
+    <li><b>Telefon açılınca çalışma:</b> Sadece otomatik yedeklemeyi açtıysanız, günlük yedeğin devam etmesi için.</li>
+  </ul>
+  <p>Kamera izni istenmez. "Kameradan yazı oku" özelliği telefonunuzun kendi kamera uygulamasını ya da galeriyi açar. Fotoğraftaki yazı telefonunuzun içinde tanınır, fotoğraf hiçbir yere gönderilmez.</p>
+
+  <h2><span>4</span>Çeviri ve yazı tanıma</h2>
+  <p>Çeviri (klavyeden ya da başka bir uygulamada yazı seçip "Nirvana Çevir" ile), dil tanıma ve fotoğraftan yazı okuma, Google ML Kit kullanılarak telefonunuzun içinde yapılır. Çevrilen metin ve fotoğraflar internete gönderilmez. ML Kit, dil paketlerini indirmek ve hizmetin çalışmasını sağlamak için Google sunucularıyla bağlantı kurabilir. Bu sırada Google'a, ML Kit koşullarına göre cihaz modeli, Android sürümü, uygulama sürümü, performans ve hata bilgileri gibi teşhis verileri ile rastgele bir kurulum kimliği iletilir. Bu bilgiler sizi tanımlamak için kullanılmaz; çevrilen ya da okunan metni içermez.</p>
+
+  <h2><span>5</span>Hareketli emojiler</h2>
+  <p>Hareketli emojiler ilk kullanımda Google'ın Noto Animated Emoji sunucusundan (fonts.gstatic.com) indirilir ve telefonunuzda saklanır. Bu indirme sırasında yazdıklarınız gönderilmez.</p>
+
+  <h2><span>5b</span>Akıllı pano ve döviz kuru</h2>
+  <p>Kopyaladığınız telefon numarası, IBAN, adres, tarih, kod gibi bilgilerin tanınması telefonunuzun içinde yapılır; kopyaladıklarınız hiçbir yere gönderilmez. Doğrulama kodları 1 dakika sonra panodan silinir. Kopyaladığınız bir tutarın ₺ karşılığını göstermek için güncel kur, Avrupa Merkez Bankası verilerini yayımlayan ücretsiz Frankfurter servisinden (api.frankfurter.app) alınır. Bu sırada sadece para birimi kodu (ör. USD) gönderilir; tutar ve kopyaladığınız metin gönderilmez.</p>
+
+  <h2><span>5c</span>Şifre önerileri</h2>
+  <p>Şifre kutularında görünen 🔑 öneriler, telefonunuzdaki şifre yöneticisi (ör. Google Şifre Yöneticisi) tarafından gösterilir. Klavye şifrelerinizi görmez ve saklamaz; yalnızca sistemin verdiği düğmeyi şeritte gösterir.</p>
+
+  <h2><span>6</span>Satın alma (Premium)</h2>
+  <p>Premium satın alma işlemi tamamen Google Play tarafından yapılır. Kart ve ödeme bilgilerinizi biz görmeyiz. Uygulama sadece Google Play'den "bu hesapta Premium satın alınmış mı" bilgisini alır.</p>
+
+  <h2><span>7</span>Yedekleme</h2>
+  <p>Yedeği nereye kaydedeceğinizi siz seçersiniz: telefonunuzdaki bir klasör ya da Google Drive gibi bir hizmet. Yedek dosyası öğrenilen kelimeleri, sık kullanılanları, kısayolları, sabitlenen pano kayıtlarını ve ayarları içerir. Seçtiğiniz yer dışında hiçbir yere gönderilmez.</p>
+
+  <h2><span>8</span>Reklam, analiz ve paylaşım</h2>
+  <p>Uygulamada reklam yoktur. Biz kendi kullanım analizi ya da izleme aracı eklemedik; yalnızca yukarıda anlatılan Google bileşenleri (ML Kit, ses tanıma, Google Play) kendi teşhis bilgilerini gönderir. Bilgileriniz satılmaz, üçüncü kişilerle paylaşılmaz.</p>
+
+  <h2><span>9</span>Çocuklar</h2>
+  <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek bilgi toplamayız. Zaten hiçbir kullanıcıdan kişisel bilgi toplamıyoruz.</p>
+
+  <h2><span>10</span>Bilgilerinizi silme</h2>
+  <p>Ayarlar → Gizlilik → "Öğrenilen kelimeleri sil", Ayarlar → Pano → "Panoyu şimdi temizle" ya da uygulamayı kaldırmak, telefonunuzdaki bütün bilgileri siler. Bizde sizinle ilgili bir bilgi bulunmadığı için ayrıca silinecek bir şey yoktur.</p>
+
+  <h2><span>11</span>Değişiklikler</h2>
+  <p>Bu politika değişirse güncel hali bu sayfada yayınlanır ve en üstteki tarih değişir.</p>
+
+  <h2><span>12</span>İletişim</h2>
+  <p>Sorularınız için: <a href="mailto:support.nirvanakeyboard@gmail.com">support.nirvanakeyboard@gmail.com</a></p>
+</section>
+
+<!-- ======================= ENGLISH ======================= -->
+<section data-l="en" lang="en">
+  <div class="card">
+    <p>In short: what you type stays on your phone. Nirvana Keyboard does not send what you type to us or anyone else, shows no ads and does not track you.</p>
+    <ul>
+      <li>No account needed; we do not collect your name, email or location.</li>
+      <li>Learned words, clipboard history, saved phrases and shortcuts are stored only on your phone.</li>
+      <li>In password fields the keyboard learns nothing and shows no suggestions.</li>
+    </ul>
+  </div>
+
+  <p>This policy explains how the Nirvana Keyboard app for Android ("the app", "the keyboard") handles information. By using the app you agree to this policy.</p>
+
+  <h2><span>1</span>What you type</h2>
+  <p>Everything you type, including word prediction and suggestions, is processed entirely on your phone. It is never sent to us or stored on our servers. We have no servers.</p>
+  <p>To predict better, the keyboard learns the words you use often and which word tends to follow another. This is stored only on your phone. You can turn learning off or delete learned words in Settings → Privacy. Nothing is learned in password fields or in fields that ask for no personalized learning.</p>
+
+  <h2><span>2</span>Information stored on your phone</h2>
+  <table class="stack">
+    <thead><tr><th>Information</th><th>Why</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Learned words and word pairs</td><td>Better prediction</td><td>Your phone only</td></tr>
+      <tr><td>Clipboard history</td><td>To paste again what you copied</td><td>Your phone only; deleted after the period you choose. Copies marked as sensitive are not saved.</td></tr>
+      <tr><td>Saved phrases, shortcuts, settings</td><td>Content you add</td><td>Your phone only</td></tr>
+    </tbody>
+  </table>
+  <p>Uninstalling the app deletes all of this from your phone.</p>
+
+  <h2><span>3</span>Permissions and why</h2>
+  <ul>
+    <li><b>Microphone:</b> used only when you tap voice typing. Your speech goes to your phone's speech recognition service (usually Google's), which may process it over the internet under its own privacy policy. We do not store recordings.</li>
+    <li><b>Contacts:</b> read only with your permission, in two cases: when you tap "Import contacts to dictionary" names are added to the on-phone dictionary; and if "Show contact name for numbers" is on, a number you type or copy is matched to a name in your contacts on your phone. Your contacts are never sent anywhere or copied.</li>
+    <li><b>Internet:</b> used to download translation language packs and animated emoji the first time, for speech recognition when needed, and for purchases through Google Play. What you type is not sent for these purposes.</li>
+    <li><b>Vibration:</b> for key vibration.</li>
+    <li><b>Run at startup:</b> only if you turn on automatic backup, so the daily backup keeps running.</li>
+  </ul>
+  <p>The app does not request camera permission. "Read text from camera" opens your own camera app or gallery; the text is recognized on your phone and the photo is not uploaded.</p>
+
+  <h2><span>4</span>Translation and text recognition</h2>
+  <p>Translation (from the keyboard or by selecting text in any app and choosing "Nirvana Çevir"), language detection and reading text from photos run on your phone using Google ML Kit. Translated text and photos are not sent over the internet. ML Kit may contact Google servers to download language packs and run the service, and, under Google's ML Kit terms, sends diagnostics data such as device model, Android version, app version, performance and error information, together with a random installation ID. This data is not used to identify you and does not include the text you translate or scan.</p>
+
+  <h2><span>5</span>Animated emoji</h2>
+  <p>Animated emoji are downloaded on first use from Google's Noto Animated Emoji server (fonts.gstatic.com) and stored on your phone. Nothing you type is sent during this download.</p>
+
+  <h2><span>5b</span>Smart clipboard and exchange rates</h2>
+  <p>Recognizing phone numbers, IBANs, addresses, dates and codes you copy happens on your phone; what you copy is never sent anywhere. Verification codes are cleared from the clipboard after 1 minute. To show the value of a copied amount in your currency, the current rate is fetched from the free Frankfurter service (api.frankfurter.app), which publishes European Central Bank data. Only the currency code (e.g. USD) is sent; the amount and the text you copied are not.</p>
+
+  <h2><span>5c</span>Password suggestions</h2>
+  <p>The 🔑 suggestions in password fields are shown by your phone's password manager (e.g. Google Password Manager). The keyboard does not see or store your passwords; it only shows the button the system provides.</p>
+
+  <h2><span>6</span>Purchases (Premium)</h2>
+  <p>Premium purchases are handled entirely by Google Play. We never see your card or payment details. The app only receives from Google Play whether Premium was purchased on your account.</p>
+
+  <h2><span>7</span>Backup</h2>
+  <p>You choose where a backup is saved: a folder on your phone or a service such as Google Drive. The backup file contains learned words, saved phrases, shortcuts, pinned clipboard items and settings. It is not sent anywhere else.</p>
+
+  <h2><span>8</span>Ads, analytics and sharing</h2>
+  <p>The app has no ads. We have not added any analytics or tracking tools of our own; only the Google components described above (ML Kit, speech recognition, Google Play) send their own diagnostics. Your information is not sold or shared with third parties.</p>
+
+  <h2><span>9</span>Children</h2>
+  <p>The app is not directed at children under 13. We do not knowingly collect information from children, and we do not collect personal information from any user.</p>
+
+  <h2><span>10</span>Deleting your information</h2>
+  <p>Settings → Privacy → "Delete learned words", Settings → Clipboard → "Clear clipboard now", or uninstalling the app removes all information from your phone. We hold no information about you, so there is nothing else to delete.</p>
+
+  <h2><span>11</span>Changes</h2>
+  <p>If this policy changes, the updated version is published on this page and the date at the top changes.</p>
+
+  <h2><span>12</span>Contact</h2>
+  <p>Questions: <a href="mailto:support.nirvanakeyboard@gmail.com">support.nirvanakeyboard@gmail.com</a></p>
+</section>
+
+<footer>
+  <span data-l="tr" style="display:inline">Son güncelleme: 24 Kasım 2026</span><span data-l="en" style="display:inline">Last updated: 24 November 2026</span> · support.nirvanakeyboard@gmail.com
+</footer>
+</main>
+<script>
+{
+  const root = document.documentElement;
+  const upd = document.querySelector('.upd');
+  const h1 = document.querySelector('h1 span');
+  const show = () => {
+    const en = location.hash === '#en';
+    root.classList.toggle('en', en);
+    root.lang = en ? 'en' : 'tr';
+    document.getElementById('btn-tr').classList.toggle('on', !en);
+    document.getElementById('btn-en').classList.toggle('on', en);
+    h1.textContent = en ? 'Privacy Policy' : 'Gizlilik Politikası';
+    upd.textContent = en ? 'Last updated 24 November 2026' : 'Son güncelleme 24 Kasım 2026';
+    document.title = en ? 'Nirvana Keyboard – Privacy Policy' : 'Nirvana Klavye – Gizlilik Politikası';
+    document.querySelectorAll('footer [data-l]').forEach(s => s.style.display = (s.dataset.l === (en ? 'en' : 'tr')) ? 'inline' : 'none');
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
