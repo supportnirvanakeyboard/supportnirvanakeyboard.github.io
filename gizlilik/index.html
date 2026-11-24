@@ -9,7 +9,7 @@
 <style>
 /* VOICE: calm, plain, trustworthy legal page
    IDEA: the keyboard's own pastel card — a policy set like a well-typed memo
-   PICTURE: the app's 9/ABC key as the mark beside a one-line promise
+   PICTURE: the app's lotus icon as the mark beside a one-line promise
    COLOUR and TYPE: Nirvana pastel (#E9ECF1, #F7F6F2, #252726, accent #3E63CD), Poppins
    LAYOUT: one readable column, language switch, summary card first, then numbered sections */
 :root{color-scheme:light dark;--bg:light-dark(#E9ECF1,#16181C);--card:light-dark(#F7F6F2,#202329);--ink:light-dark(#252726,#ECEEF1);--sub:light-dark(#5B626A,#A9B0B9);--line:light-dark(#DDE0E7,#2E323A);--acc:light-dark(#3E63CD,#8FB0FF)}
@@ -18,7 +18,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;font-weight:300;overflow-x:clip}
 main{max-width:760px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
 header{display:flex;gap:18px;align-items:center;margin-bottom:22px}
-.mark{flex:none;width:64px;height:64px;border-radius:18px;background:#252726;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.mark{flex:none;width:72px;height:72px}
 .mark b{font-weight:500;font-size:28px}.mark i{font-style:normal;font-size:10px;letter-spacing:2px;margin-top:3px;opacity:.85}
 h1{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
 .meta{color:var(--sub);font-size:14px;margin-top:4px}
@@ -45,7 +45,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
 <body>
 <main>
 <header>
-  <div class="mark" aria-hidden="true"><b>9</b><i>ABC</i></div>
+  <img class="mark" src="icon.png" alt="" aria-hidden="true">
   <div>
     <h1><span data-l="tr" style="display:inline">Gizlilik Politikası</span></h1>
     <div class="meta">Nirvana Klavye · <span class="upd"></span></div>
