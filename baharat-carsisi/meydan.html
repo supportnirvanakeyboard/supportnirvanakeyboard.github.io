@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Baharat Çarşısı – Meydan okuma</title>
+<meta property="og:title" content="Baharat Çarşısı – Meydan okuma"><meta property="og:description" content="Arkadaşın seni Baharat Çarşısı'nda bir bölüme meydan okuyor. Geçebilir misin?"><meta property="og:image" content="https://supportnirvanakeyboard.github.io/baharat-carsisi/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#2a160b;color:#4a2a16;font:17px/1.6 'Baloo 2',system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:40px 16px 60px}.card{background:#fff4e0;border-radius:22px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.35);text-align:center}
+img{width:96px;height:96px;border-radius:22px}h1{margin:10px 0 4px;font-size:30px;line-height:1.15;color:#b5481e}p{margin:8px 0}
+.btn{display:block;margin:14px auto 0;max-width:320px;padding:13px 18px;border-radius:16px;background:#b5481e;color:#fff4e0;font-weight:800;text-decoration:none}.btn.alt{background:#f1dcb8;color:#7a3a14}.small{font-size:14px;color:#8a6448}</style></head>
+<body><main><div class="card"><img src="icon.png" alt="">
+<h1 id="t">Meydan okuma!</h1><p id="d">Arkadaşın seni Baharat Çarşısı'nda bir bölüme meydan okuyor.</p>
+<a class="btn" id="open" href="#">Oyunda aç</a><a class="btn alt" id="play" href="https://play.google.com/store/apps/details?id=com.baharatcarsisi.oyun">Google Play'den indir</a>
+<p class="small" id="n">Oyun yüklüyse "Oyunda aç" bölümü açar. Yüklü değilse Google Play'den ücretsiz indirebilirsin.</p></div></main>
+<script>
+// Bu sayfa hiçbir bilgi toplamaz ve göndermez. Adresteki ?m=SEVIYE.HAMLE.YILDIZ sadece oyuna iletilir.
+(function(){
+var PKG='com.baharatcarsisi.oyun',PLAY='https://play.google.com/store/apps/details?id='+PKG;
+var q=(location.search.match(/[?&]m=(\d{1,4})\.(\d{1,4})\.([0-3])(?:&|$)/))||null;
+var en=!/^tr/i.test(navigator.language||'tr');
+var $=function(i){return document.getElementById(i)};
+if(en){document.documentElement.lang='en';document.title='Spice Bazaar – Challenge';$('t').textContent='Challenge!';$('open').textContent='Open in the game';$('play').textContent='Get it on Google Play';
+ $('n').textContent='If the game is installed, "Open in the game" starts the level. If not, you can get it free on Google Play.';}
+if(q){var L=q[1],m=q[2],s=+q[3];
+ $('d').textContent=en?('Your friend finished Level '+L+' of Spice Bazaar in '+m+' moves '+'⭐'.repeat(s)+'. Can you beat that?')
+   :('Arkadaşın Baharat Çarşısı\'nda Seviye '+L+'\'i '+m+' hamlede '+'⭐'.repeat(s)+' bitirdi. Sen geçebilir misin?');}
+var code=q?(q[1]+'.'+q[2]+'.'+q[3]):'';
+var android=/Android/i.test(navigator.userAgent);
+// Android'de Chrome: oyun yüklüyse açar, değilse Google Play'e gider.
+var intent='intent://meydan'+(code?'?m='+code:'')+'#Intent;scheme=baharatcarsisi;package='+PKG+';S.browser_fallback_url='+encodeURIComponent(PLAY)+';end';
+if(android){$('open').href=intent;try{location.replace(intent)}catch(e){}}
+else{$('open').style.display='none';$('n').textContent=en?'Spice Bazaar is an Android game. Get it on Google Play.':'Baharat Çarşısı bir Android oyunu. Google Play\'den indirebilirsin.';}
+})();
+</script></body></html>
