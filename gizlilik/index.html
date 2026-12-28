@@ -68,7 +68,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
     </ul>
   </div>
 
-  <p>Bu politika, Android için Nirvana Klavye uygulamasının ("uygulama", "klavye") hangi bilgileri nasıl kullandığını açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
+  <p>Bu politika, Android için Nirvana Klavye uygulamasının ("uygulama", "klavye") hangi bilgileri nasıl kullandığını açıklar.</p>
 
   <h2><span>1</span>Yazdıklarınız</h2>
   <p>Klavyede yazdığınız her şey, kelime tahmini ve öneriler dahil, tamamen telefonunuzun içinde işlenir. Yazdıklarınız bize gönderilmez, sunucularımızda saklanmaz. Bizim bir sunucumuz yoktur.</p>
@@ -81,6 +81,8 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
       <tr><td>Öğrenilen kelimeler ve kelime sıraları</td><td>Daha iyi tahmin</td><td>Sadece telefonunuz</td></tr>
       <tr><td>Pano geçmişi</td><td>Kopyaladıklarınızı tekrar yapıştırabilmeniz</td><td>Sadece telefonunuz; seçtiğiniz süre sonunda silinir. Hassas olarak işaretlenen kopyalar kaydedilmez.</td></tr>
       <tr><td>Sık kullanılanlar, kısayollar, ayarlar</td><td>Sizin eklediğiniz içerik</td><td>Sadece telefonunuz</td></tr>
+      <tr><td>E-posta kutularına yazdığınız son 5 e-posta adresi</td><td>Aynı adresi tek dokunuşla yeniden yazabilmeniz</td><td>Sadece telefonunuz; yedeğe girmez. Öğrenmeyi kapatırsanız yeni adres hatırlanmaz.</td></tr>
+      <tr><td>"Kameradan yazı oku" ile çektiğiniz son fotoğraf</td><td>İçindeki yazıyı okumak</td><td>Sadece telefonunuz, uygulamanın geçici alanında; yeni fotoğraf çekince eskisinin yerine geçer</td></tr>
     </tbody>
   </table>
   <p>Uygulamayı kaldırdığınızda bu tablodaki bilgiler telefonunuzdan silinir. İki şey kalabilir: sizin aldığınız yedek dosyaları (bölüm 7) ve ücretsiz denemenin başlangıç tarihi (bölüm 6).</p>
@@ -89,20 +91,20 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
   <ul>
     <li><b>Mikrofon:</b> Sadece sesle yazma düğmesine dokunduğunuzda açılır. "Eller serbest" seçeneğini açtıysanız mesajınız gittikten sonra da dinlemeye devam eder; "kapat" dediğinizde ya da bir süre (en çok 2 dakika) ses gelmediğinde kapanır. Konuşmanız telefonunuzun ses tanıma hizmetine iletilir; bu hizmet genellikle Google'a aittir ve kendi gizlilik politikasına göre çalışır. Telefonunuzda internetsiz tanıma varsa o kullanılır. Yoksa ya da çalışmazsa, ses internet üzerinden işlenmeden önce uygulama size sorar (1.0.4 sürümünden itibaren; önceki sürümlerde ses tanıma hizmeti sesi gerekirse internet üzerinden de işleyebilir). Dinleme sürerken son 20 saniyelik ses, cümle aralarında söz kaçmasın diye telefonunuzun belleğinde tutulur; dosyaya yazılmaz, bize gönderilmez ve dinleme bitince silinir. Ses kaydı bizim tarafımızdan saklanmaz.</li>
     <li><b>Kişiler (rehber):</b> İki durumda, siz izin verirseniz okunur: "Kişileri sözlüğe aktar" dediğinizde isimler telefonunuzdaki sözlüğe eklenir; "Numarada kişi adını göster" açıksa, yazdığınız ya da kopyaladığınız bir numaranın rehberinizde kime ait olduğu telefonunuzun içinde eşleştirilir. Rehberiniz bize ya da başkasına gönderilmez. Sözlüğe eklediğiniz isimler, yedek alırsanız yedek dosyasında da yer alır.</li>
-    <li><b>İnternet:</b> Şunlar için kullanılır: çeviri dil paketlerinin ilk indirilmesi, hareketli emojilerin ilk indirilmesi, ses tanıma (gerekirse), döviz kurlarının indirilmesi ve Google Play üzerinden satın alma. Yazdıklarınız bu amaçlarla gönderilmez.</li>
+    <li><b>İnternet:</b> Şunlar için kullanılır: çeviri dil paketlerinin ilk indirilmesi, hareketli emojilerin ilk indirilmesi, ses tanıma (gerekirse), döviz kurlarının indirilmesi ve Google Play üzerinden satın alma. Yazdıklarınız bu amaçlarla gönderilmez. Her internet bağlantısında olduğu gibi, bağlanılan sunucu internet adresinizi (IP) görür; bu adres bize gelmez.</li>
     <li><b>Titreşim:</b> Tuş titreşimi için.</li>
     <li><b>Telefon açılınca çalışma:</b> Sadece otomatik yedeklemeyi açtıysanız, günlük yedeğin devam etmesi için.</li>
   </ul>
   <p>Kamera izni istenmez. "Kameradan yazı oku" özelliği telefonunuzun kendi kamera uygulamasını ya da galeriyi açar. Fotoğraftaki yazı telefonunuzun içinde tanınır, fotoğraf hiçbir yere gönderilmez.</p>
 
   <h2><span>4</span>Çeviri ve yazı tanıma</h2>
-  <p>Çeviri (klavyeden ya da başka bir uygulamada yazı seçip "Nirvana Çevir" ile), dil tanıma ve fotoğraftan yazı okuma, Google ML Kit kullanılarak telefonunuzun içinde yapılır. Çevrilen metin ve fotoğraflar internete gönderilmez. ML Kit, dil paketlerini indirmek ve hizmetin çalışmasını sağlamak için Google sunucularıyla bağlantı kurabilir. Bu sırada Google'a, ML Kit koşullarına göre cihaz modeli, Android sürümü, uygulama sürümü, performans ve hata bilgileri gibi teşhis verileri ile rastgele bir kurulum kimliği iletilir. Bu bilgiler sizi tanımlamak için kullanılmaz; çevrilen ya da okunan metni içermez.</p>
+  <p>Çeviri (klavyeden ya da başka bir uygulamada yazı seçip "Nirvana Çevir" ile), dil tanıma ve fotoğraftan yazı okuma, Google ML Kit kullanılarak telefonunuzun içinde yapılır. Çevrilen metin ve fotoğraflar internete gönderilmez. ML Kit, dil paketlerini indirmek ve hizmetin çalışmasını sağlamak için Google sunucularıyla bağlantı kurabilir. Bu sırada Google'a, ML Kit koşullarına göre cihaz modeli, Android sürümü, uygulama sürümü, performans ve hata bilgileri, çeviride seçilen diller, tanınan dilin adı ve rastgele bir kurulum kimliği iletilir. Google bunları teşhis ve kullanım analizi için kullanır. Google'ın açıklamasına göre kurulum kimliği sizi ya da cihazınızı tek başına tanımlamak için değildir. Çevrilen ya da okunan metin bu bilgilerin içinde yoktur.</p>
 
   <h2><span>5</span>Hareketli emojiler</h2>
-  <p>Hareketli emojiler ilk kullanımda Google'ın Noto Animated Emoji sunucusundan (fonts.gstatic.com) indirilir ve telefonunuzda saklanır. Bu indirme sırasında yazdıklarınız gönderilmez.</p>
+  <p>Hareketli emojiler ilk kullanımda Google'ın Noto Animated Emoji sunucusundan (fonts.gstatic.com) indirilir ve telefonunuzda saklanır. Bu indirme sırasında yazdıklarınız gönderilmez; Google'ın sunucusu hangi emojinin istendiğini ve internet adresinizi (IP) görür.</p>
 
   <h2><span>5b</span>Akıllı pano ve döviz kuru</h2>
-  <p>Kopyaladığınız telefon numarası, IBAN, adres, tarih, kod gibi bilgilerin tanınması telefonunuzun içinde yapılır; kopyaladıklarınız hiçbir yere gönderilmez. Doğrulama kodları 1 dakika sonra panodan silinir. Kopyaladığınız bir tutarın ₺ karşılığını göstermek için güncel kur, Avrupa Merkez Bankası verilerini yayımlayan ücretsiz Frankfurter servisinden (api.frankfurter.app) alınır. Bu sırada sadece para birimi kodu (ör. USD) gönderilir; tutar ve kopyaladığınız metin gönderilmez. Döviz çevirici (kısayollarda 💱) açıksa ve izin verdiyseniz, kurlar günde en çok bir kez Türkiye Cumhuriyet Merkez Bankası'nın herkese açık kur listesinden (www.tcmb.gov.tr) indirilir; TCMB listesinde olmayan paralar (ör. Macar forinti) için euro kuru Frankfurter'dan alınır. Bu sırada hiçbir kişisel bilgi, tutar ya da yazdığınız bir şey gönderilmez. Döviz çevirici Ayarlar → Kısayollar'dan kapatılabilir, ayrıca sadece Wi-Fi'da indirme seçilebilir.</p>
+  <p>Kopyaladığınız telefon numarası, IBAN, adres, tarih, kod gibi bilgilerin tanınması telefonunuzun içinde yapılır; klavye kopyaladıklarınızı kendiliğinden hiçbir yere göndermez. Çıkan öneriye siz dokunursanız (ör. harita, WhatsApp, kargo takibi) o bilgi açılan uygulamaya ya da siteye geçer. Doğrulama kodları 1 dakika sonra panodan silinir. Kopyaladığınız bir tutarın ₺ karşılığını göstermek için güncel kur, Avrupa Merkez Bankası verilerini yayımlayan ücretsiz Frankfurter servisinden (api.frankfurter.app) alınır. Bu sırada sadece para birimi kodu (ör. USD) gönderilir; tutar ve kopyaladığınız metin gönderilmez. Döviz çevirici (kısayollarda 💱) açıksa ve izin verdiyseniz, kurlar günde en çok bir kez Türkiye Cumhuriyet Merkez Bankası'nın herkese açık kur listesinden (www.tcmb.gov.tr) indirilir; TCMB listesinde olmayan paralar (ör. Macar forinti) için euro kuru Frankfurter'dan alınır. Bu sırada tutar ya da yazdığınız bir şey gönderilmez; yalnızca bağlanılan sunucu internet adresinizi (IP) görür. Döviz çevirici Ayarlar → Kısayollar'dan kapatılabilir, ayrıca sadece Wi-Fi'da indirme seçilebilir.</p>
 
   <h2><span>5c</span>Şifre önerileri</h2>
   <p>Şifre kutularında görünen 🔑 öneriler, telefonunuzdaki şifre yöneticisi (ör. Google Şifre Yöneticisi) tarafından gösterilir. Klavye şifrelerinizi görmez ve saklamaz; yalnızca sistemin verdiği düğmeyi şeritte gösterir.</p>
@@ -115,19 +117,23 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
   <p>Yedeği nereye kaydedeceğinizi siz seçersiniz: telefonunuzdaki bir klasör ya da Google Drive gibi bir hizmet. Yedek dosyası öğrenilen kelimeleri (sözlüğe eklediğiniz kişi isimleri dahil), sık kullanılanları, kısayolları, sabitlenen pano kayıtlarını ve ayarları içerir. Seçtiğiniz yer dışında hiçbir yere gönderilmez.</p>
 
   <h2><span>8</span>Reklam, analiz ve paylaşım</h2>
-  <p>Uygulamada reklam yoktur. Biz kendi kullanım analizi ya da izleme aracı eklemedik; yalnızca yukarıda anlatılan Google bileşenleri (ML Kit, ses tanıma, Google Play) kendi teşhis bilgilerini gönderir. Bilgileriniz satılmaz, üçüncü kişilerle paylaşılmaz.</p>
+  <p>Uygulamada reklam yoktur. Biz kendi kullanım analizi ya da izleme aracı eklemedik; yalnızca yukarıda anlatılan Google bileşenleri (ML Kit, ses tanıma, Google Play) kendi teşhis ve kullanım bilgilerini Google'a gönderir. Biz bilgilerinizi satmayız ve kimseye vermeyiz.</p>
 
   <h2><span>9</span>Çocuklar</h2>
-  <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek bilgi toplamayız. Zaten hiçbir kullanıcıdan kişisel bilgi toplamıyoruz.</p>
+  <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek bilgi toplamayız.</p>
 
   <h2><span>10</span>Bilgilerinizi silme</h2>
-  <p>Ayarlar → Gizlilik → "Öğrenilen kelimeleri sil" öğrenilen kelimeleri ve kelime sıralarını, Ayarlar → Pano → "Panoyu şimdi temizle" sabitlemediğiniz pano kayıtlarını siler; sabitlediklerinizi tek tek silebilirsiniz. Uygulamayı kaldırmak, bölüm 2'deki tabloda yazan bütün bilgileri siler. Aldığınız yedek dosyalarını kaydettiğiniz yerden kendiniz silebilirsiniz. Bizde sizinle ilgili bir bilgi bulunmaz.</p>
+  <p>Ayarlar → Gizlilik → "Öğrenilen kelimeleri sil" öğrenilen kelimeleri ve kelime sıralarını, Ayarlar → Pano → "Panoyu şimdi temizle" sabitlemediğiniz pano kayıtlarını siler; sabitlediklerinizi tek tek silebilirsiniz. Hatırlanan e-posta adreslerini silmek için telefonunuzun Ayarlar → Uygulamalar → Nirvana Klavye → Depolama bölümünden "Verileri temizle" deyin; bu işlem klavyenin bütün verilerini ve ayarlarını siler. Uygulamayı kaldırmak, bölüm 2'deki tabloda yazan bütün bilgileri siler. Aldığınız yedek dosyalarını kaydettiğiniz yerden kendiniz silebilirsiniz. Bize e-posta yazmadıysanız bizde sizinle ilgili bir bilgi bulunmaz.</p>
 
-  <h2><span>11</span>Değişiklikler</h2>
+  <h2><span>11</span>Bilgileriniz nasıl korunur</h2>
+  <p>Klavyenin sakladığı bilgiler, telefonunuzda uygulamanın kendi özel alanında durur; Android diğer uygulamaların buraya girmesine izin vermez. Bu bilgiler Android'in otomatik bulut yedeğine de girmez; tek istisna bölüm 6'daki deneme tarihidir. İndirmeler şifreli bağlantıyla (HTTPS) yapılır. Aldığınız yedek dosyası şifreli değildir; güvendiğiniz bir yerde saklayın.</p>
+
+  <h2><span>12</span>Değişiklikler</h2>
   <p>Bu politika değişirse güncel hali bu sayfada yayınlanır ve en üstteki tarih değişir.</p>
 
-  <h2><span>12</span>İletişim</h2>
+  <h2><span>13</span>İletişim</h2>
   <p>Sorularınız için: <a href="mailto:support.nirvanakeyboard@gmail.com">support.nirvanakeyboard@gmail.com</a></p>
+  <p>Bize yazarsanız e-posta adresinizi ve mesajınızı yalnızca size cevap vermek için kullanırız. İstediğinizde yazışmayı sileriz.</p>
 </section>
 
 <!-- ======================= ENGLISH ======================= -->
@@ -141,7 +147,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
     </ul>
   </div>
 
-  <p>This policy explains how the Nirvana Keyboard app for Android ("the app", "the keyboard") handles information. By using the app you agree to this policy.</p>
+  <p>This policy explains how the Nirvana Keyboard app for Android ("the app", "the keyboard") handles information.</p>
 
   <h2><span>1</span>What you type</h2>
   <p>Everything you type, including word prediction and suggestions, is processed entirely on your phone. It is never sent to us or stored on our servers. We have no servers.</p>
@@ -154,6 +160,8 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
       <tr><td>Learned words and word pairs</td><td>Better prediction</td><td>Your phone only</td></tr>
       <tr><td>Clipboard history</td><td>To paste again what you copied</td><td>Your phone only; deleted after the period you choose. Copies marked as sensitive are not saved.</td></tr>
       <tr><td>Saved phrases, shortcuts, settings</td><td>Content you add</td><td>Your phone only</td></tr>
+      <tr><td>The last 5 email addresses you typed in email fields</td><td>To enter the same address again with one tap</td><td>Your phone only; not included in backups. If you turn learning off, no new address is remembered.</td></tr>
+      <tr><td>The last photo you took with "Read text from camera"</td><td>To read the text in it</td><td>Your phone only, in the app's temporary storage; replaced when you take a new photo</td></tr>
     </tbody>
   </table>
   <p>Uninstalling the app deletes the information in this table from your phone. Two things may remain: backup files you made (section 7) and the date your free trial started (section 6).</p>
@@ -162,20 +170,20 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
   <ul>
     <li><b>Microphone:</b> turned on only when you tap voice typing. If you chose "Hands-free", it keeps listening after your message is sent, and turns off when you say "kapat" or after a period of silence (2 minutes at most). Your speech goes to your phone's speech recognition service (usually Google's), which works under its own privacy policy. On-device recognition is used when your phone has it. If it is missing or not working, the app asks you before your speech is processed over the internet (from version 1.0.4; in earlier versions the speech recognition service may also process it over the internet when needed). While listening, the last 20 seconds of audio are kept in your phone's memory so that no words are lost between sentences; they are not written to a file or sent to us, and are erased when listening ends. We do not store recordings.</li>
     <li><b>Contacts:</b> read only with your permission, in two cases: when you tap "Import contacts to dictionary" names are added to the on-phone dictionary; and if "Show contact name for numbers" is on, a number you type or copy is matched to a name in your contacts on your phone. Your contacts are not sent to us or anyone else. Names you added to the dictionary are included in the backup file if you make a backup.</li>
-    <li><b>Internet:</b> used to download translation language packs and animated emoji the first time, for speech recognition when needed, to download exchange rates, and for purchases through Google Play. What you type is not sent for these purposes.</li>
+    <li><b>Internet:</b> used to download translation language packs and animated emoji the first time, for speech recognition when needed, to download exchange rates, and for purchases through Google Play. What you type is not sent for these purposes. As with any internet connection, the server contacted sees your internet (IP) address; that address does not reach us.</li>
     <li><b>Vibration:</b> for key vibration.</li>
     <li><b>Run at startup:</b> only if you turn on automatic backup, so the daily backup keeps running.</li>
   </ul>
   <p>The app does not request camera permission. "Read text from camera" opens your own camera app or gallery; the text is recognized on your phone and the photo is not uploaded.</p>
 
   <h2><span>4</span>Translation and text recognition</h2>
-  <p>Translation (from the keyboard or by selecting text in any app and choosing "Nirvana Çevir"), language detection and reading text from photos run on your phone using Google ML Kit. Translated text and photos are not sent over the internet. ML Kit may contact Google servers to download language packs and run the service, and, under Google's ML Kit terms, sends diagnostics data such as device model, Android version, app version, performance and error information, together with a random installation ID. This data is not used to identify you and does not include the text you translate or scan.</p>
+  <p>Translation (from the keyboard or by selecting text in any app and choosing "Nirvana Çevir"), language detection and reading text from photos run on your phone using Google ML Kit. Translated text and photos are not sent over the internet. ML Kit may contact Google servers to download language packs and run the service, and, under Google's ML Kit terms, sends Google the device model, Android version, app version, performance and error information, the languages chosen for translation, the name of the detected language and a random installation ID. Google uses these for diagnostics and usage analytics. According to Google, the installation ID is not intended to uniquely identify you or your device. The text you translate or scan is not included.</p>
 
   <h2><span>5</span>Animated emoji</h2>
-  <p>Animated emoji are downloaded on first use from Google's Noto Animated Emoji server (fonts.gstatic.com) and stored on your phone. Nothing you type is sent during this download.</p>
+  <p>Animated emoji are downloaded on first use from Google's Noto Animated Emoji server (fonts.gstatic.com) and stored on your phone. Nothing you type is sent during this download; Google's server sees which emoji is requested and your internet (IP) address.</p>
 
   <h2><span>5b</span>Smart clipboard and exchange rates</h2>
-  <p>Recognizing phone numbers, IBANs, addresses, dates and codes you copy happens on your phone; what you copy is never sent anywhere. Verification codes are cleared from the clipboard after 1 minute. To show the value of a copied amount in your currency, the current rate is fetched from the free Frankfurter service (api.frankfurter.app), which publishes European Central Bank data. Only the currency code (e.g. USD) is sent; the amount and the text you copied are not. If the currency converter (💱 in shortcuts) is on and you allowed it, rates are downloaded at most once a day from the public rate list of the Central Bank of the Republic of Türkiye (www.tcmb.gov.tr); for currencies not on that list (e.g. Hungarian forint) the euro rate is taken from Frankfurter. No personal data, amounts or anything you type is sent. The converter can be turned off in Settings → Shortcuts, and downloads can be limited to Wi-Fi.</p>
+  <p>Recognizing phone numbers, IBANs, addresses, dates and codes you copy happens on your phone; the keyboard never sends what you copy anywhere on its own. If you tap a suggestion (e.g. map, WhatsApp, parcel tracking), that information is passed to the app or site that opens. Verification codes are cleared from the clipboard after 1 minute. To show the value of a copied amount in Turkish lira, the current rate is fetched from the free Frankfurter service (api.frankfurter.app), which publishes European Central Bank data. Only the currency code (e.g. USD) is sent; the amount and the text you copied are not. If the currency converter (💱 in shortcuts) is on and you allowed it, rates are downloaded at most once a day from the public rate list of the Central Bank of the Republic of Türkiye (www.tcmb.gov.tr); for currencies not on that list (e.g. Hungarian forint) the euro rate is taken from Frankfurter. No amounts or anything you type is sent; the server contacted only sees your internet (IP) address. The converter can be turned off in Settings → Shortcuts, and downloads can be limited to Wi-Fi.</p>
 
   <h2><span>5c</span>Password suggestions</h2>
   <p>The 🔑 suggestions in password fields are shown by your phone's password manager (e.g. Google Password Manager). The keyboard does not see or store your passwords; it only shows the button the system provides.</p>
@@ -188,19 +196,23 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
   <p>You choose where a backup is saved: a folder on your phone or a service such as Google Drive. The backup file contains learned words (including contact names you added to the dictionary), saved phrases, shortcuts, pinned clipboard items and settings. It is not sent anywhere else.</p>
 
   <h2><span>8</span>Ads, analytics and sharing</h2>
-  <p>The app has no ads. We have not added any analytics or tracking tools of our own; only the Google components described above (ML Kit, speech recognition, Google Play) send their own diagnostics. Your information is not sold or shared with third parties.</p>
+  <p>The app has no ads. We have not added any analytics or tracking tools of our own; only the Google components described above (ML Kit, speech recognition, Google Play) send their own diagnostics and usage information to Google. We do not sell your information or give it to anyone.</p>
 
   <h2><span>9</span>Children</h2>
-  <p>The app is not directed at children under 13. We do not knowingly collect information from children, and we do not collect personal information from any user.</p>
+  <p>The app is not directed at children under 13. We do not knowingly collect information from children.</p>
 
   <h2><span>10</span>Deleting your information</h2>
-  <p>Settings → Privacy → "Delete learned words" deletes learned words and word pairs; Settings → Clipboard → "Clear clipboard now" deletes clipboard items you have not pinned; pinned items can be deleted one by one. Uninstalling the app deletes everything listed in the table in section 2. You can delete backup files yourself from where you saved them. We hold no information about you.</p>
+  <p>Settings → Privacy → "Delete learned words" deletes learned words and word pairs; Settings → Clipboard → "Clear clipboard now" deletes clipboard items you have not pinned; pinned items can be deleted one by one. To delete remembered email addresses, open your phone's Settings → Apps → Nirvana Klavye → Storage and choose "Clear data"; this deletes all of the keyboard's data and settings. Uninstalling the app deletes everything listed in the table in section 2. You can delete backup files yourself from where you saved them. Unless you have emailed us, we hold no information about you.</p>
 
-  <h2><span>11</span>Changes</h2>
+  <h2><span>11</span>How your information is protected</h2>
+  <p>What the keyboard stores is kept in the app's own private storage on your phone, which Android does not let other apps open. It is not included in Android's automatic cloud backup either; the only exception is the trial date in section 6. Downloads use an encrypted connection (HTTPS). Backup files you make are not encrypted; keep them somewhere you trust.</p>
+
+  <h2><span>12</span>Changes</h2>
   <p>If this policy changes, the updated version is published on this page and the date at the top changes.</p>
 
-  <h2><span>12</span>Contact</h2>
+  <h2><span>13</span>Contact</h2>
   <p>Questions: <a href="mailto:support.nirvanakeyboard@gmail.com">support.nirvanakeyboard@gmail.com</a></p>
+  <p>If you write to us, we use your email address and message only to reply to you. We delete the correspondence when you ask.</p>
 </section>
 
 <footer>
