@@ -87,7 +87,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
 
   <h2><span>3</span>İzinler ve neden istendikleri</h2>
   <ul>
-    <li><b>Mikrofon:</b> Sadece sesle yazma düğmesine dokunduğunuzda kullanılır. Konuşmanız telefonunuzun ses tanıma hizmetine iletilir. Bu hizmet genellikle Google'a aittir ve sesi kendi gizlilik politikasına göre, gerekirse internet üzerinden işler. Ses kaydı bizim tarafımızdan saklanmaz.</li>
+    <li><b>Mikrofon:</b> Sadece sesle yazma düğmesine dokunduğunuzda açılır. "Eller serbest" seçeneğini açtıysanız mesajınız gittikten sonra da dinlemeye devam eder; "kapat" dediğinizde ya da bir süre (en çok 2 dakika) ses gelmediğinde kapanır. Konuşmanız telefonunuzun ses tanıma hizmetine iletilir; bu hizmet genellikle Google'a aittir ve kendi gizlilik politikasına göre çalışır. Telefonunuzda internetsiz tanıma varsa o kullanılır. Yoksa ya da çalışmazsa, ses internet üzerinden işlenmeden önce uygulama size sorar (1.0.4 sürümünden itibaren; önceki sürümlerde ses tanıma hizmeti sesi gerekirse internet üzerinden de işleyebilir). Dinleme sürerken son 20 saniyelik ses, cümle aralarında söz kaçmasın diye telefonunuzun belleğinde tutulur; dosyaya yazılmaz, bize gönderilmez ve dinleme bitince silinir. Ses kaydı bizim tarafımızdan saklanmaz.</li>
     <li><b>Kişiler (rehber):</b> İki durumda, siz izin verirseniz okunur: "Kişileri sözlüğe aktar" dediğinizde isimler telefonunuzdaki sözlüğe eklenir; "Numarada kişi adını göster" açıksa, yazdığınız ya da kopyaladığınız bir numaranın rehberinizde kime ait olduğu telefonunuzun içinde eşleştirilir. Rehberiniz bize ya da başkasına gönderilmez. Sözlüğe eklediğiniz isimler, yedek alırsanız yedek dosyasında da yer alır.</li>
     <li><b>İnternet:</b> Şunlar için kullanılır: çeviri dil paketlerinin ilk indirilmesi, hareketli emojilerin ilk indirilmesi, ses tanıma (gerekirse), döviz kurlarının indirilmesi ve Google Play üzerinden satın alma. Yazdıklarınız bu amaçlarla gönderilmez.</li>
     <li><b>Titreşim:</b> Tuş titreşimi için.</li>
@@ -160,7 +160,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
 
   <h2><span>3</span>Permissions and why</h2>
   <ul>
-    <li><b>Microphone:</b> used only when you tap voice typing. Your speech goes to your phone's speech recognition service (usually Google's), which may process it over the internet under its own privacy policy. We do not store recordings.</li>
+    <li><b>Microphone:</b> turned on only when you tap voice typing. If you chose "Hands-free", it keeps listening after your message is sent, and turns off when you say "kapat" or after a period of silence (2 minutes at most). Your speech goes to your phone's speech recognition service (usually Google's), which works under its own privacy policy. On-device recognition is used when your phone has it. If it is missing or not working, the app asks you before your speech is processed over the internet (from version 1.0.4; in earlier versions the speech recognition service may also process it over the internet when needed). While listening, the last 20 seconds of audio are kept in your phone's memory so that no words are lost between sentences; they are not written to a file or sent to us, and are erased when listening ends. We do not store recordings.</li>
     <li><b>Contacts:</b> read only with your permission, in two cases: when you tap "Import contacts to dictionary" names are added to the on-phone dictionary; and if "Show contact name for numbers" is on, a number you type or copy is matched to a name in your contacts on your phone. Your contacts are not sent to us or anyone else. Names you added to the dictionary are included in the backup file if you make a backup.</li>
     <li><b>Internet:</b> used to download translation language packs and animated emoji the first time, for speech recognition when needed, to download exchange rates, and for purchases through Google Play. What you type is not sent for these purposes.</li>
     <li><b>Vibration:</b> for key vibration.</li>
@@ -204,7 +204,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
 </section>
 
 <footer>
-  <span data-l="tr" style="display:inline">Son güncelleme: 24 Aralık 2026</span><span data-l="en" style="display:inline">Last updated: 24 December 2026</span> · support.nirvanakeyboard@gmail.com
+  <span data-l="tr" style="display:inline">Son güncelleme: 29 Aralık 2026</span><span data-l="en" style="display:inline">Last updated: 29 December 2026</span> · support.nirvanakeyboard@gmail.com
 </footer>
 </main>
 <script>
@@ -219,7 +219,7 @@ html:not(.en) [data-l=tr],html.en [data-l=en]{display:block}
     document.getElementById('btn-tr').classList.toggle('on', !en);
     document.getElementById('btn-en').classList.toggle('on', en);
     h1.textContent = en ? 'Privacy Policy' : 'Gizlilik Politikası';
-    upd.textContent = en ? 'Last updated 24 December 2026' : 'Son güncelleme 24 Aralık 2026';
+    upd.textContent = en ? 'Last updated 29 December 2026' : 'Son güncelleme 29 Aralık 2026';
     document.title = en ? 'Nirvana Keyboard – Privacy Policy' : 'Nirvana Klavye – Gizlilik Politikası';
     document.querySelectorAll('footer [data-l]').forEach(s => s.style.display = (s.dataset.l === (en ? 'en' : 'tr')) ? 'inline' : 'none');
   };
